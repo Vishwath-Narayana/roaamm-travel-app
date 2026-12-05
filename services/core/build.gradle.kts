@@ -1,8 +1,8 @@
 plugins {
     java
-    id("org.springframework.boot") version "4.1.2"
+    id("org.springframework.boot") version "4.2.0"
     id("io.spring.dependency-management") version "1.1.7"
-    id("org.graalvm.buildtools.native") version "1.1.19"
+    id("org.graalvm.buildtools.native") version "1.1.20"
 }
 
 group = "com.plinthwell"
@@ -28,7 +28,7 @@ dependencies {
     implementation("org.flywaydb:flyway-database-postgresql")
     runtimeOnly("org.postgresql:postgresql")
     // WebAuthn verification. 0.32 is on Jackson 3, like Spring Boot 4 (docs/adr/0005).
-    implementation("com.webauthn4j:webauthn4j-core:0.32.0.RELEASE")
+    implementation("com.webauthn4j:webauthn4j-core:0.32.1.RELEASE")
     testImplementation("org.springframework.boot:spring-boot-starter-webmvc-test")
     testImplementation("org.springframework.boot:spring-boot-testcontainers")
     testImplementation("org.testcontainers:testcontainers-junit-jupiter")
